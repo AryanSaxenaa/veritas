@@ -1,0 +1,36 @@
+{
+  "name": "veritas-carbon---blockchain-lifecycle-management",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "@react-three/fiber": "^9.4.2",
+    "@studio-freight/lenis": "^1.0.42",
+    "clsx": "^2.1.1",
+    "ethers": "^6.8.1",
+    "framer-motion": "^12.23.26",
+    "hardhat": "^2.17.0",
+    "lucide-react": "^0.562.0",
+    "mongoose": "^9.1.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^7.11.0",
+    "tailwind-merge": "^3.4.0",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
