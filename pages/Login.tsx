@@ -16,7 +16,7 @@ const Login: React.FC = () => {
         setError('');
         setLoading(true);
         try {
-            const apiUrl = '/api';
+            const apiUrl = import.meta.env.VITE_API_URL || '/api';
 
             const res = await fetch(`${apiUrl}/auth/login`, {
                 method: 'POST',

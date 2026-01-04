@@ -18,8 +18,7 @@ const Register: React.FC = () => {
         setError('');
         setLoading(true);
         try {
-            // Using relative path '/api' to leverage Vite Proxy (avoids CORS/Port issues)
-            const apiUrl = '/api';
+            const apiUrl = import.meta.env.VITE_API_URL || '/api';
 
             const res = await fetch(`${apiUrl}/auth/register`, {
                 method: 'POST',
